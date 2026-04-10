@@ -40,3 +40,110 @@ body {
 .menu-list a:hover {
   color: #2c4b4b;
 }
+
+.carousel {
+  position: relative;
+  height: 600px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.carousel-inner {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.7);
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  background: linear-gradient(to right, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.1) 100%);
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.hero-text {
+  color: #ffffff;
+  max-width: 600px;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #a0d2d2;
+  margin-bottom: 1rem;
+}
+
+.hero-text h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+}
+
+.hero-text h1 span {
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero-text .description {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-main, .btn-sub {
+  padding: 12px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-main {
+  background-color: #4A7C7C;
+  color: white;
+}
+
+.btn-sub {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-main:hover { background-color: #3a6363; }
+.btn-sub:hover { background: white; color: #4A7C7C; }
+
+.slide img {
+  filter: brightness(0.85);
+}
+
+@media (max-width: 768px) {
+  .carousel {
+    height: 350px;
+  }
+}
