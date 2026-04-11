@@ -1,7 +1,7 @@
-const track = document.querySelector('.carousel-inner'); 
+const track = document.querySelector('.carousel-inner');
 const slides = document.querySelectorAll('.slide');
 const cards = document.querySelectorAll('.treatment-card');
-
+//tiririri
 let currentIndex = 0;
 const totalSlides = slides.length;
 

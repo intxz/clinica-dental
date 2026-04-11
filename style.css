@@ -16,14 +16,14 @@ body {
 /* ========================================= */
 /* 2. CABECERA Y NAVEGACIÓN (NAVBAR)           */
 /* Estilos para el logotipo y menú principal   */
-/* ========================================= */
+/* =========================================     */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem 5%;
   background-color: #ffffff;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   position: relative;
   z-index: 100;
 }
@@ -58,10 +58,10 @@ body {
 /* ========================================= */
 .carousel {
   position: relative;
-  height: 600px; 
+  height: 600px;
   width: 100%;
   overflow: hidden;
-  background-color: #333; 
+  background-color: #333;
 }
 
 .carousel-overlay {
@@ -71,7 +71,7 @@ body {
   width: 100%;
   height: 100%;
   z-index: 10;
-  background: linear-gradient(to right, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.2) 100%);
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.2) 100%);
   display: flex;
   align-items: center;
   padding: 0 8%;
@@ -118,7 +118,8 @@ body {
   gap: 1rem;
 }
 
-.btn-main, .btn-sub {
+.btn-main,
+.btn-sub {
   padding: 14px 30px;
   border-radius: 50px;
   text-decoration: none;
@@ -137,8 +138,16 @@ body {
   color: white;
 }
 
-.btn-main:hover { background-color: #3a6363; transform: translateY(-2px); }
-.btn-sub:hover { background: white; color: #4A7C7C; transform: translateY(-2px); }
+.btn-main:hover {
+  background-color: #3a6363;
+  transform: translateY(-2px);
+}
+
+.btn-sub:hover {
+  background: white;
+  color: #4A7C7C;
+  transform: translateY(-2px);
+}
 
 /* --- Lógica y Transiciones del Carrusel --- */
 .carousel-inner {
@@ -249,7 +258,7 @@ body {
   border-radius: 15px;
   text-align: center;
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  border: 1px solid rgba(0,0,0,0.05);
+  border: 1px solid rgba(0, 0, 0, 0.05);
   cursor: pointer;
   position: relative;
   overflow: hidden;
@@ -270,7 +279,7 @@ body {
   justify-content: center;
   overflow: hidden;
   border-radius: 50%;
-  background-color: #f0f7f7; 
+  background-color: #f0f7f7;
   border: 2px solid #4A7C7C22;
 }
 
@@ -280,6 +289,7 @@ body {
   object-fit: cover;
   transition: transform 0.5s ease;
 }
+
 .treatment-card:hover .card-icon img {
   transform: scale(1.1);
 }
@@ -354,24 +364,26 @@ body {
 
 .team-card {
   text-align: center;
-  group; 
+  group;
 }
 
 .team-image {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 5; /* Formato retrato profesional */
+  aspect-ratio: 4 / 5;
+  /* Formato retrato profesional */
   border-radius: 12px;
   overflow: hidden;
   margin-bottom: 1.5rem;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
 }
 
 .team-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(20%); /* Efecto elegante sutil */
+  filter: grayscale(20%);
+  /* Efecto elegante sutil */
   transition: all 0.5s ease;
 }
 
@@ -402,7 +414,8 @@ body {
 /* ========================================= */
 .contact {
   padding: 100px 5%;
-  background-color: #1a1a1a; /* Fondo oscuro */
+  background-color: #1a1a1a;
+  /* Fondo oscuro */
   color: #ffffff;
 }
 
@@ -418,11 +431,12 @@ body {
 }
 
 .location-card {
-  background-color: #262626; /* Gris ligeramente más claro para la tarjeta */
+  background-color: #262626;
+  /* Gris ligeramente más claro para la tarjeta */
   border-radius: 15px;
   overflow: hidden;
   transition: transform 0.3s ease;
-  border: 1px solid rgba(255,255,255,0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .location-card:hover {
@@ -433,12 +447,14 @@ body {
 .map-container {
   width: 100%;
   height: 200px;
-  filter: grayscale(0.5) contrast(1.2); /* Mapa estilo elegante */
+  filter: grayscale(0.5) contrast(1.2);
+  /* Mapa estilo elegante */
   transition: filter 0.3s;
 }
 
 .location-card:hover .map-container {
-  filter: grayscale(0); /* El mapa recupera color al hover */
+  filter: grayscale(0);
+  /* El mapa recupera color al hover */
 }
 
 .location-info {
@@ -477,7 +493,7 @@ body {
 .hours {
   margin-top: 2rem;
   padding-top: 1.5rem;
-  border-top: 1px solid rgba(255,255,255,0.1);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .hours h4 {
@@ -513,7 +529,8 @@ body {
 }
 
 .faq-item summary {
-  list-style: none; /* Quita la flecha nativa en algunos navegadores */
+  list-style: none;
+  /* Quita la flecha nativa en algunos navegadores */
   font-weight: 600;
   font-size: 1.1rem;
   color: #2c3e50;
@@ -544,8 +561,15 @@ body {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(-10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* Efecto hover profesional */
@@ -558,14 +582,30 @@ body {
 /* Adaptación a dispositivos móviles y tablets */
 /* ========================================= */
 @media (max-width: 768px) {
-  .carousel { height: 450px; }
-  .navbar { flex-direction: column; padding: 1rem; gap: 1rem; }
-  .menu-list { gap: 1rem; font-size: 0.9rem; }
-  .hero-btns { flex-direction: column; }
+  .carousel {
+    height: 450px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .menu-list {
+    gap: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .hero-btns {
+    flex-direction: column;
+  }
+
   .about-content {
-    grid-template-columns: 1fr; 
+    grid-template-columns: 1fr;
     gap: 2rem;
   }
+
   .section-title {
     font-size: 2rem;
   }
