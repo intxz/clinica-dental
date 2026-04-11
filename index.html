@@ -15,10 +15,17 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="img/png" href="assets/img/Cut logo.png">
+  
+  <link rel="apple-touch-icon" href="assets/img/Cut logo.png">
   <script src="index.js" defer></script>
 </head>
 
 <body>
+  <!-- ========================================= -->
+  <!-- HEADER / NAVEGACIÓN                       -->
+  <!-- Navegación principal, anclada en la parte superior -->
+  <!-- ========================================= -->
   <nav class="navbar">
   <div class="logo">
     <a href="index.html">
@@ -35,6 +42,10 @@
 </nav>
 
   <main>
+  <!-- ========================================= -->
+  <!-- SECCIÓN HERO / CARRUSEL                   -->
+  <!-- Sección principal ('Hero') y galería de imágenes de fondo -->
+  <!-- ========================================= -->
   <section class="carousel" aria-label="Galería de la clínica">
   <div class="carousel-overlay">
     <div class="container">
@@ -58,6 +69,319 @@
     <div class="slide"><img src="assets/carrusel/5.jpg" alt="Instalaciones 5"></div>
     <div class="slide"><img src="assets/carrusel/6.jpg" alt="Instalaciones 6"></div>
     <div class="slide"><img src="assets/carrusel/7.jpg" alt="Instalaciones 7"></div>
+  </div>
+</section>
+<!-- ========================================= -->
+<!-- SECCIÓN: QUIÉNES SOMOS                      -->
+<!-- Información sobre la trayectoria e historia de la clínica -->
+<!-- ========================================= -->
+<section class="about" id="quienes-somos">
+  <div class="container-about">
+    <div class="about-grid">
+      <header class="about-header">
+        <p class="kicker-dark">Nuestra Historia</p>
+        <h2 class="section-title">Una saga familiar en constante actualización</h2>
+      </header>
+      
+      <div class="about-content">
+        <article class="about-text">
+          <p>
+            Fundada a finales de los 60 por el <b>Dr. Rodolfo Medina padre</b>, nuestra clínica ubicada en <b>Sant Feliu de Llobregat</b> y, posteriormente, <b>Montcada i Reixac</b>, ofrece la experiencia y solvencia de una saga familiar especializada y en constante formación en el cuidado odontológico.
+          </p>
+          <p>
+            Con la incorporación de la tercera generación a la consulta y gracias a su activa presencia como docentes en varias universidades, garantizamos el <i>expertise</i>, los recursos tecnológicos, la innovación y técnicas más vanguardistas.
+          </p>
+        </article>
+
+        <article class="about-text">
+          <p>
+            El <b>Dr. Rodolfo Medina</b> tomó el relevo en el año 80 tras realizar su especialidad en ortodoncia en el Hospital de Niños de Barcelona. Posteriormente se incorporó la <b>Dra. Yazmín Machuca</b> (UAB, UIC), especializada en ATM y gerodontología.
+          </p>
+          <p>
+            La continuidad llega con su hija <b>Kyrenia Medina</b> (UIC, New York University - NYU) y la <b>Dra. Marta Estruga</b> (UB), completando un equipo multidisciplinar experto en ortodoncia, implantología, prostodoncia, periodoncia, estética y gerodontología.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="section-divider"></div>
+
+<!-- ========================================= -->
+<!-- SECCIÓN: TRATAMIENTOS                       -->
+<!-- Grid de tarjetas con los servicios y especialidades ofrecidas -->
+<!-- ========================================= -->
+<section class="treatments" id="tratamientos">
+  <div class="container-about">
+    <header class="about-header">
+      <p class="kicker-dark">Especialidades</p>
+      <h2 class="section-title">Odontología integral con un enfoque especializado</h2>
+    </header>
+
+    <div class="treatments-grid">
+      <article class="treatment-card">
+        <div class="card-icon"><img src="assets/img/implante.jpeg" alt="implante"></div>
+        <h3>Implantes dentales</h3>
+        <p class="card-desc">Soluciones fijas para reemplazar dientes perdidos y recuperar función y estética.</p>
+        <button class="btn-more">Ver más</button>
+      </article>
+
+      <article class="treatment-card">
+        <div class="card-icon"><img src="assets/img/ortodoncia.png" alt="ortodoncia"></div>
+        <h3>Ortodoncia</h3>
+        <p class="card-desc">Corrección de la alineación dental en niños y adultos mediante diferentes técnicas.</p>
+        <button class="btn-more">Ver más</button>
+      </article>
+
+      <article class="treatment-card">
+        <div class="card-icon"><img src="assets/img/estetica.jpeg" alt="estetica"></div>
+        <h3>Estética dental</h3>
+        <p class="card-desc">Tratamientos orientados a mejorar la armonía de la sonrisa con técnicas mínimamente invasivas.</p>
+        <button class="btn-more">Ver más</button>
+      </article>
+
+      <article class="treatment-card">
+        <div class="card-icon"><img src="assets/img/implante.jpeg" alt="implante"></div>
+        <h3>Prótesis Dental</h3>
+        <p class="card-desc">Tratamientos complejos destinados a recuperar función masticatoria y estética dental.</p>
+        <button class="btn-more">Ver más</button>
+      </article>
+
+      <article class="treatment-card">
+        <div class="card-icon"><img src="assets/img/odonto.jpeg" alt="odonto"></div>
+        <h3>Odontología general</h3>
+        <p class="card-desc">Prevención, revisiones y tratamientos conservadores para mantener la salud dental.</p>
+        <button class="btn-more">Ver más</button>
+      </article>
+
+      <article class="treatment-card">
+        <div class="card-icon"><img src="assets/img/implante.jpeg" alt="implante"></div>
+        <h3>ATM y oclusión</h3>
+        <p class="card-desc">Diagnóstico y tratamiento de alteraciones funcionales relacionadas con la mordida.</p>
+        <button class="btn-more">Ver más</button>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ========================================= -->
+<!-- SECCIÓN: EQUIPO                             -->
+<!-- Grid del equipo médico y de gestión de la clínica -->
+<!-- ========================================= -->
+<section class="team" id="equipo">
+  <div class="container-about">
+    <header class="about-header">
+      <p class="kicker-dark">Nuestro Equipo</p>
+      <h2 class="section-title">Profesionales de vanguardia a su servicio mejorar fotos</h2>
+    </header>
+
+    <div class="team-grid">
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/doctor.png" alt="Dr. Rodolfo Medina Garrido">
+        </div>
+        <div class="team-info">
+          <h3>Dr. Rodolfo Medina Garrido</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/dra.png" alt="Dra. Yazmin Machuca Ortiz">
+        </div>
+        <div class="team-info">
+          <h3>Dra. Yazmin Machuca Ortiz</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/kyre.png" alt="Dra. Kyrenia Medina Machuca">
+        </div>
+        <div class="team-info">
+          <h3>Dra. Kyrenia Medina Machuca</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/marta.png" alt="Dra. Marta Estruga">
+        </div>
+        <div class="team-info">
+          <h3>Dra. Marta Estruga</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/karyna.png" alt="Dra. Karyna Cebria">
+        </div>
+        <div class="team-info">
+          <h3>Dra. Karyna Cebria</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/ana.png" alt="Ana Fernández Coordinadora">
+        </div>
+        <div class="team-info">
+          <h3>Ana Fernández Coordinadora</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/yolanda.png" alt="Yolanda Fontanillas Coordinadora">
+        </div>
+        <div class="team-info">
+          <h3>Yolanda Fontanillas Coordinadora</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/vinyet.png" alt="Vinyet Riera Higienista">
+        </div>
+        <div class="team-info">
+          <h3>Vinyet Riera Higienista</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/sonia.png" alt="Sonia Tuda Higienista">
+        </div>
+        <div class="team-info">
+          <h3>Sonia Tuda Higienista</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+
+      <article class="team-card">
+        <div class="team-image">
+          <img src="assets/img/adri.png" alt="Adria Gago Higienista">
+        </div>
+        <div class="team-info">
+          <h3>bujarrila</h3>
+          <p>especialidad</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================= -->
+<!-- SECCIÓN: PREGUNTAS FRECUENTES (FAQ)         -->
+<!-- Sección interactiva (details/summary) para dudas comunes -->
+<!-- ========================================= -->
+<section class="faq" id="faq">
+  <div class="container-about">
+    <header class="about-header">
+      <p class="kicker-dark">Resolución de dudas</p>
+      <h2 class="section-title">Preguntas Frecuentes</h2>
+    </header>
+
+    <div class="faq-wrapper">
+      <details class="faq-item">
+        <summary>¿Es doloroso el tratamiento de implantes dentales?</summary>
+        <div class="faq-answer">
+          <p>
+            Gracias al uso de anestesia local avanzada y técnicas de cirugía mínimamente invasiva, el procedimiento es indoloro. En casos de cirugía compleja, el postoperatorio se gestiona mediante protocolos farmacológicos específicos que controlan la inflamación sistémica.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>¿A qué edad se debe realizar la primera visita al ortodoncista?</summary>
+        <div class="faq-answer">
+          <p>
+            Se recomienda una primera evaluación a los <b>6 o 7 años</b>. A esta edad, aunque no hayan erupcionado todos los dientes definitivos, podemos evaluar el crecimiento óseo de la maxila y la mandíbula, permitiendo tratamientos interceptivos más sencillos.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>¿Qué garantías de higiene y esterilización ofrece la clínica?</summary>
+        <div class="faq-answer">
+          <p>
+            Seguimos protocolos estrictos de desinfección hospitalaria. Utilizamos autoclaves de <b>Clase B</b> con ciclos de vacío fraccionado, garantizando la eliminación del 100% de microorganismos y esporas. Cada ciclo de esterilización es monitorizado mediante indicadores químicos y biológicos.
+          </p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>¿Trabajan con seguros médicos o financiación?</summary>
+        <div class="faq-answer">
+          <p>
+            Colaboramos con las principales mutuas del sector. Además, ofrecemos planes de financiación a medida para tratamientos complejos (implantes, ortodoncia completa) para facilitar el acceso a una salud bucodental de calidad.
+          </p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ========================================= -->
+<!-- SECCIÓN: CONTACTO Y UBICACIÓN               -->
+<!-- Direcciones, mapas integrados y vías de comunicación -->
+<!-- ========================================= -->
+<section class="contact" id="contacto">
+  <div class="container-about">
+    <header class="about-header">
+      <p class="kicker">Contacto</p>
+      <h2 class="section-title text-white">Nuestras Sedes</h2>
+    </header>
+
+    <div class="contact-grid">
+      <article class="location-card">
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2994.4!2d2.044!3d41.383!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDIyJzU4LjgiTiAywrAwMiczOC40IkU!5e0!3m2!1ses!2ses!4v1620000000000!5m2!1ses!2ses" 
+            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+        <div class="location-info">
+          <h3>Sant Feliu de Llobregat</h3>
+          <p><i class="icon">📍</i> Carrer Vidal i Ribas, 08980</p>
+          <p><i class="icon">📞</i> <a href="tel:+34936664011">936 664 011</a></p>
+          <p><i class="icon">✉️</i> <a href="mailto:stfeliu@medinamachuca.com">stfeliu@medinamachuca.com</a></p>
+          <div class="hours">
+            <h4>Horario:</h4>
+            <p>L-M: 9:30-13:00 y 16:00-20:00</p>
+            <p>X-J: 9:30-20:00 (Ininterrumpido)</p>
+            <p>V: 9:30-13:00</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="location-card">
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2990.2!2d2.188!3d41.485!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDHCsDI5JzA2LjAiTiAywrAxMScxNi44IkU!5e0!3m2!1ses!2ses!4v1620000000000!5m2!1ses!2ses" 
+            width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+        <div class="location-info">
+          <h3>Montcada i Reixac</h3>
+          <p><i class="icon">📍</i> Avenida Ribera, 31 - Baixos, 08110</p>
+          <p><i class="icon">📞</i> <a href="tel:+34935641584">935 641 584</a></p>
+          <p><i class="icon">✉️</i> <a href="mailto:montcada@medinamachuca.com">montcada@medinamachuca.com</a></p>
+          <div class="hours">
+            <h4>Horario:</h4>
+            <p>L-J: 10:00-13:00 y 16:00-20:00</p>
+            <p>V: 10:00-13:00</p>
+          </div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 </main>

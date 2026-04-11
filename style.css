@@ -1,3 +1,7 @@
+/* ========================================= */
+/* 1. ESTILOS GLOBALES Y RESET                 */
+/* Normalización básica para evitar inconsistencias entre navegadores */
+/* ========================================= */
 * {
   margin: 0;
   padding: 0;
@@ -9,7 +13,10 @@ body {
   overflow-x: hidden;
 }
 
-/* NAVBAR */
+/* ========================================= */
+/* 2. CABECERA Y NAVEGACIÓN (NAVBAR)           */
+/* Estilos para el logotipo y menú principal   */
+/* ========================================= */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -45,16 +52,18 @@ body {
   color: #2c4b4b;
 }
 
-/* CAROUSEL CONTENEDOR */
+/* ========================================= */
+/* 3. SECCIÓN HERO / CARRUSEL                  */
+/* Contenedor principal con imagen de fondo centralizada */
+/* ========================================= */
 .carousel {
   position: relative;
   height: 600px; 
   width: 100%;
   overflow: hidden;
-  background-color: #333; /* Fondo oscuro mientras cargan las fotos */
+  background-color: #333; 
 }
 
-/* OVERLAY (TEXTO SOBRE LA IMAGEN) */
 .carousel-overlay {
   position: absolute;
   top: 0;
@@ -100,7 +109,10 @@ body {
   opacity: 0.9;
 }
 
-/* BOTONES */
+/* ========================================= */
+/* 4. COMPONENTES: BOTONES                     */
+/* Clases de utilidad para botones en la web   */
+/* ========================================= */
 .hero-btns {
   display: flex;
   gap: 1rem;
@@ -128,7 +140,7 @@ body {
 .btn-main:hover { background-color: #3a6363; transform: translateY(-2px); }
 .btn-sub:hover { background: white; color: #4A7C7C; transform: translateY(-2px); }
 
-/* LÓGICA DEL SLIDER */
+/* --- Lógica y Transiciones del Carrusel --- */
 .carousel-inner {
   display: flex;
   width: 100%;
@@ -145,13 +157,416 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.7); /* Oscurece la foto para leer el texto blanco */
+  filter: brightness(0.7);
 }
 
-/* RESPONSIVE */
+/* ========================================= */
+/* 5. SECCIÓN: QUIÉNES SOMOS                   */
+/* Estilos para la biografía y tarjetas       */
+/* ========================================= */
+.about {
+  padding: 100px 5%;
+  background-color: #ffffff;
+}
+
+.container-about {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-header {
+  margin-bottom: 4rem;
+  text-align: center;
+}
+
+.kicker-dark {
+  color: #4A7C7C;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  font-weight: 800;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  line-height: 1.8;
+  color: #444;
+  font-size: 1.05rem;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+}
+
+.about-text b {
+  color: #4A7C7C;
+}
+
+.section-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #4A7C7C, transparent);
+  opacity: 0.3;
+  margin: 0 auto;
+  width: 80%;
+}
+
+/* ========================================= */
+/* 6. SECCIÓN: TRATAMIENTOS                    */
+/* Layout de cuadrícula para las patologías   */
+/* ========================================= */
+.treatments {
+  padding: 100px 5%;
+  background-color: #f9fbfb;
+}
+
+.treatments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* Componente individual: Tarjeta de Tratamiento */
+.treatment-card {
+  background: #ffffff;
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(0,0,0,0.05);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.treatment-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(74, 124, 124, 0.1);
+  border-color: #4A7C7C;
+}
+
+.card-icon {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background-color: #f0f7f7; 
+  border: 2px solid #4A7C7C22;
+}
+
+.card-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.treatment-card:hover .card-icon img {
+  transform: scale(1.1);
+}
+
+.treatment-card h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.card-desc {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  /* Estado inicial: oculto o semi-oculto */
+  opacity: 0;
+  max-height: 0;
+  transition: all 0.4s ease;
+}
+
+/* Cuando la tarjeta está activa o tiene hover */
+.treatment-card:hover .card-desc,
+.treatment-card.active .card-desc {
+  opacity: 1;
+  max-height: 100px;
+  margin-top: 1rem;
+}
+
+.btn-more {
+  margin-top: 1.5rem;
+  background: none;
+  border: none;
+  color: #4A7C7C;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.treatment-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #4A7C7C;
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.treatment-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* ========================================= */
+/* 7. SECCIÓN: EQUIPO                          */
+/* Presentación del equipo de odontólogos      */
+/* ========================================= */
+.team {
+  padding: 100px 5%;
+  background-color: #ffffff;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.team-card {
+  text-align: center;
+  group; 
+}
+
+.team-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5; /* Formato retrato profesional */
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.team-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(20%); /* Efecto elegante sutil */
+  transition: all 0.5s ease;
+}
+
+/* Efecto al pasar el ratón por la tarjeta */
+.team-card:hover .team-image img {
+  transform: scale(1.08);
+  filter: grayscale(0%);
+}
+
+.team-info h3 {
+  color: #2c3e50;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.team-info p {
+  color: #4A7C7C;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ========================================= */
+/* 8. SECCIÓN: CONTACTO                        */
+/* Grillas, mapas insertados y direcciones     */
+/* ========================================= */
+.contact {
+  padding: 100px 5%;
+  background-color: #1a1a1a; /* Fondo oscuro */
+  color: #ffffff;
+}
+
+.text-white {
+  color: #ffffff !important;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+.location-card {
+  background-color: #262626; /* Gris ligeramente más claro para la tarjeta */
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  border-color: #4A7C7C;
+}
+
+.map-container {
+  width: 100%;
+  height: 200px;
+  filter: grayscale(0.5) contrast(1.2); /* Mapa estilo elegante */
+  transition: filter 0.3s;
+}
+
+.location-card:hover .map-container {
+  filter: grayscale(0); /* El mapa recupera color al hover */
+}
+
+.location-info {
+  padding: 2rem;
+}
+
+.location-info h3 {
+  color: #a0d2d2;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.location-info p {
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+  color: #ccc;
+  display: flex;
+  align-items: center;
+}
+
+.location-info a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.location-info a:hover {
+  color: #a0d2d2;
+}
+
+.icon {
+  margin-right: 10px;
+  font-style: normal;
+}
+
+.hours {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.hours h4 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #4A7C7C;
+  margin-bottom: 1rem;
+}
+
+.hours p {
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+/* ========================================= */
+/* 9. SECCIÓN: PREGUNTAS FRECUENTES (FAQ)      */
+/* Acordeones estilizados para resolver dudas  */
+/* ========================================= */
+.faq {
+  padding: 80px 5%;
+  background-color: #ffffff;
+}
+
+.faq-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid #eee;
+  padding: 1rem 0;
+  transition: all 0.3s ease;
+}
+
+.faq-item summary {
+  list-style: none; /* Quita la flecha nativa en algunos navegadores */
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #2c3e50;
+  padding: 1rem;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-item summary::after {
+  content: '+';
+  color: #4A7C7C;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faq-answer {
+  padding: 0 1rem 1rem 1rem;
+  color: #666;
+  line-height: 1.6;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Efecto hover profesional */
+.faq-item:hover {
+  background-color: #f9fbfb;
+}
+
+/* ========================================= */
+/* 10. MEDIA QUERIES (RESPONSIVE)              */
+/* Adaptación a dispositivos móviles y tablets */
+/* ========================================= */
 @media (max-width: 768px) {
   .carousel { height: 450px; }
   .navbar { flex-direction: column; padding: 1rem; gap: 1rem; }
   .menu-list { gap: 1rem; font-size: 0.9rem; }
   .hero-btns { flex-direction: column; }
+  .about-content {
+    grid-template-columns: 1fr; 
+    gap: 2rem;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
 }
