@@ -178,6 +178,77 @@ body {
   background-color: #ffffff;
 }
 
+/* ========================================= */
+/* 5.1 COMPONENTES: FADE CAROUSEL (Antes y Después) */
+/* ========================================= */
+.fade-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+.fade-slide.active {
+  opacity: 1;
+}
+
+/* Efecto diagonal: Antes a la izquierda, Después a la derecha */
+.split-before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Corta la imagen trazando un polígono que termina a la mitad con ángulo */
+  clip-path: polygon(0 0, 59.5% 0, 39.5% 100%, 0 100%);
+  z-index: 1;
+}
+
+.split-after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* El inicio de este polígono deja una fisura de 1% que crea la línea */
+  clip-path: polygon(60.5% 0, 100% 0, 100% 100%, 40.5% 100%);
+  z-index: 1;
+}
+
+.split-before img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Centra la parte importante de la imagen en la mitad VISIBLE izquierda */
+  object-position: 25% 50%;
+}
+
+.split-after img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Centra la parte importante de la imagen en la mitad VISIBLE derecha */
+  object-position: 75% 50%;
+}
+
+.label-before, .label-after {
+  position: absolute;
+  top: 20px;
+  padding: 8px 16px;
+  background: rgba(74, 124, 124, 0.8);
+  color: #fff;
+  border-radius: 4px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+.label-before { left: 20px; }
+.label-after { right: 20px; }
+
 .container-about {
   max-width: 1200px;
   margin: 0 auto;
@@ -583,6 +654,103 @@ body {
 /* Efecto hover profesional */
 .faq-item:hover {
   background-color: #f9fbfb;
+}
+
+.reviews-container {
+  margin-top: 0 2rem 2rem 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.reviews-slider {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  height: 260px; /* Esencial para que el modo vertical recorte el sobrante */
+}
+
+/* Reducir el tamaño de las tarjetas forzosamente */
+.review-item > div {
+  padding: 1.5rem !important;
+}
+
+.review-item p {
+  font-size: 0.9rem !important;
+  margin-bottom: 0.5rem !important;
+  min-height: auto !important;
+}
+
+.review-item .stars {
+  font-size: 1.2rem !important;
+  margin-bottom: 0.8rem !important;
+}
+
+.reviews-track {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.review-item {
+  width: 100%;
+  min-height: 100%;
+  /* Cada tarjeta ocupa el 100% de la altura del slider */
+  padding: 0 5px;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.review-item p {
+  font-style: italic;
+  font-size: 0.9rem !important;
+  line-height: 1.5;
+  color: #e0e0e0 !important;
+  margin-bottom: 0.5rem !important;
+  min-height: 3.5rem;
+}
+
+.review-item .author {
+  display: block;
+  font-size: 0.75rem;
+  color: #4A7C7C;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Botón Ver más en Google */
+.btn-google-more {
+  display: inline-block;
+  color: #a0d2d2;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(160, 210, 210, 0.3);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.btn-google-more:hover {
+  background: #4A7C7C;
+  color: white;
+  border-color: #4A7C7C;
+}
+
+.btn-google-more span {
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+}
+
+.btn-google-more:hover span {
+  transform: translateX(5px);
 }
 
 /* ========================================= */
