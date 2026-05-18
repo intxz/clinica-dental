@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="tp-bg" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8f2f2"/>
+      <stop offset="1" stop-color="#d8eaea"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#tp-bg)"/>
+  <!-- Silueta tipo personal clínico (avatar neutro) -->
+  <circle cx="100" cy="76" r="30" fill="#7a9e9e" opacity="0.95"/>
+  <path d="M52 178c0-38 22-58 48-58s48 20 48 58H52z" fill="#7a9e9e" opacity="0.95"/>
+  <path d="M72 118h56l-8-18H80l-8 18z" fill="#ffffff" opacity="0.92"/>
+  <path d="M85 105h30v8c0 8-7 14-15 14s-15-6-15-14v-8z" fill="#ffffff" opacity="0.55"/>
+</svg>
