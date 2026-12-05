@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
   <circle cx="100" cy="100" r="100" fill="url(#tp-bg)"/>
-  <!-- Silueta tipo personal clínico (avatar neutro) -->
+  <!-- Silueta tipo personal clÃ­nico (avatar neutro) -->
   <circle cx="100" cy="76" r="30" fill="#7a9e9e" opacity="0.95"/>
   <path d="M52 178c0-38 22-58 48-58s48 20 48 58H52z" fill="#7a9e9e" opacity="0.95"/>
   <path d="M72 118h56l-8-18H80l-8 18z" fill="#ffffff" opacity="0.92"/>
